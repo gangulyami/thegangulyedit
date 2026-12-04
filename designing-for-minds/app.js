@@ -23,7 +23,7 @@ const brainDialogue={
   ],
   "brain": [
     [
-      "Oho! The gecko has the wheel.",
+      "Oho! The lizard has the wheel.",
       "Umm… that was the lizard doing its thing."
     ],
     [
