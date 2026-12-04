@@ -88,3 +88,9 @@ body[data-route="index"] .hero{grid-template-columns:1fr;gap:12px;padding:14px 0
 
 /* Sheepish Brainy: approved sweat-smile for every incorrect answer. */
 .brainy.brainy-oops{background-image:url('assets/brainy-oops.webp');background-size:contain;background-position:center;background-repeat:no-repeat;}
+
+/* Professor Brainy: a raised eyebrow and an inward gesture for the unfinished journey. */
+.finale-art .brainy-teacher{display:block;width:100%;max-width:220px;height:auto;margin:0 auto;object-fit:contain;animation:teacher-reminder .65s ease-out both;transform-origin:55% 75%}
+@keyframes teacher-reminder{0%{opacity:0;transform:translateX(8px) rotate(4deg)}100%{opacity:1;transform:none}}
+@media(max-width:600px){.finale-art .brainy-teacher{max-width:95px}}
+@media(prefers-reduced-motion:reduce){.finale-art .brainy-teacher{animation:none}}
